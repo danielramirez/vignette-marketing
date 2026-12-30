@@ -1,0 +1,9 @@
+# Footage, renders and their working frames stay out of git: the repo keeps how a piece is made, not the media.
+**/work-*/
+*.mp4
+*.mov
+*.wav
+*.mp3
+.DS_Store
+__pycache__/
+.venv/

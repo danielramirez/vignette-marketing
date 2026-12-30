@@ -1,0 +1,463 @@
+{
+ "voice_chain": "highpass=f=80,equalizer=f=300:t=q:w=1.2:g=-2,loudnorm=I=-16:TP=-1.5:LRA=11",
+ "scenes": [
+  {
+   "kind": "face",
+   "take": "vignette-es-1.mov",
+   "in": 0.22,
+   "out": 4.0,
+   "shot": "close",
+   "face": [
+    0.438,
+    0.406
+   ],
+   "captions": [
+    [
+     0.3,
+     1.75,
+     "Editar tus propias fotos"
+    ],
+    [
+     1.75,
+     2.94,
+     "no debería costarte"
+    ],
+    [
+     2.94,
+     4.0,
+     "una cuota mensual.",
+     "cuota mensual",
+     3.7
+    ]
+   ]
+  },
+  {
+   "kind": "face",
+   "take": "vignette-es-2.mov",
+   "in": 0.04,
+   "out": 6.28,
+   "shot": "medium",
+   "face": [
+    0.442,
+    0.406
+   ],
+   "title": {
+    "y": 372,
+    "exit": 6.16,
+    "parts": [
+     [
+      "Vignette",
+      800,
+      3.55,
+      null,
+      205
+     ],
+     [
+      "1.0",
+      300,
+      3.7,
+      null,
+      205
+     ]
+    ]
+   },
+   "captions": [
+    [
+     0.1,
+     1.4,
+     "Soy fotógrafo de acción"
+    ],
+    [
+     1.4,
+     2.7,
+     "e ingeniero de software."
+    ],
+    [
+     3.2,
+     4.1,
+     "Hice Vignette,"
+    ],
+    [
+     4.1,
+     5.02,
+     "el editor RAW"
+    ],
+    [
+     5.02,
+     6.28,
+     "que no te esconde nada."
+    ]
+   ],
+   "cards": {
+    "from": 0.05,
+    "exit": 2.85,
+    "y": 430,
+    "h": 320,
+    "speed": 1250,
+    "files": [
+     "IFG1512",
+     "DSG7089",
+     "IFG1866",
+     "IFG7516",
+     "DSG4044",
+     "IFG1720",
+     "IFG2763",
+     "IFG2324",
+     "IFG3682"
+    ]
+   }
+  },
+  {
+   "kind": "card",
+   "take": "vignette-es-3.mov",
+   "in": 0.38,
+   "out": 6.79,
+   "in_from": {
+    "type": "rise",
+    "len": 0.34
+   },
+   "card": {
+    "folder": "~/Fotos/2026/surf/",
+    "files": [
+     "IMG_4821.ARW",
+     "IMG_4822.ARW"
+    ],
+    "note": "tu edición, formato abierto",
+    "path_at": 0.42,
+    "arw_at": 0.85,
+    "xmp1_at": 3.0,
+    "xmp2_at": 4.03,
+    "note_at": 5.0
+   },
+   "captions": [
+    [
+     0.45,
+     1.55,
+     "Tus ediciones"
+    ],
+    [
+     1.55,
+     3.0,
+     "quedan en archivos abiertos"
+    ],
+    [
+     3.0,
+     4.2,
+     "junto a cada foto."
+    ],
+    [
+     4.2,
+     5.32,
+     "Tus fotos son tuyas,"
+    ],
+    [
+     5.32,
+     6.79,
+     "con o sin Vignette."
+    ]
+   ]
+  },
+  {
+   "kind": "rec",
+   "view": "recipe",
+   "take": "vignette-es-4.mov",
+   "in": 0.27,
+   "out": 4.31,
+   "in_from": {
+    "type": "left",
+    "len": 0.34
+   },
+   "rec": "recipe-batch-master.mov",
+   "offset": 0.33,
+   "grid_at": 1.7,
+   "grid_rec": 4.6,
+   "speed": 4,
+   "cam_graph": [
+    [
+     0.27,
+     1430,
+     620,
+     600
+    ],
+    [
+     1.7,
+     1520,
+     600,
+     520
+    ]
+   ],
+   "cam_grid": [
+    [
+     1.7,
+     1650,
+     900,
+     976
+    ],
+    [
+     4.31,
+     1800,
+     900,
+     900
+    ]
+   ],
+   "captions": [
+    [
+     0.35,
+     1.55,
+     "Y una receta puede"
+    ],
+    [
+     1.55,
+     3.15,
+     "editar 100 fotos"
+    ],
+    [
+     3.15,
+     4.31,
+     "igual que una."
+    ]
+   ]
+  },
+  {
+   "kind": "face",
+   "take": "vignette-es-5.mov",
+   "in": 0.39,
+   "out": 1.8,
+   "shot": "close",
+   "face": [
+    0.446,
+    0.408
+   ],
+   "captions": [
+    [
+     0.45,
+     1.8,
+     "Pero lo que más me importa…"
+    ]
+   ]
+  },
+  {
+   "kind": "rec",
+   "view": "mixer",
+   "take": "vignette-es-6.mov",
+   "in": 0.11,
+   "out": 6.67,
+   "in_from": {
+    "type": "rise",
+    "len": 0.34
+   },
+   "rec": "aop-color-take1-master.mov",
+   "offset": 0.3,
+   "cam": [
+    [
+     0.4,
+     1400,
+     868,
+     976
+    ],
+    [
+     1.9,
+     1430,
+     880,
+     976
+    ],
+    [
+     3.0,
+     1600,
+     950,
+     760
+    ],
+    [
+     4.3,
+     1560,
+     980,
+     700
+    ],
+    [
+     5.0,
+     1560,
+     1050,
+     540
+    ],
+    [
+     5.9,
+     1700,
+     1050,
+     540
+    ],
+    [
+     6.4,
+     2360,
+     1050,
+     720
+    ],
+    [
+     6.97,
+     2400,
+     1060,
+     700
+    ]
+   ],
+   "captions": [
+    [
+     0.2,
+     1.5,
+     "Antes de mover un control,"
+    ],
+    [
+     1.5,
+     2.62,
+     "te muestra qué parte"
+    ],
+    [
+     2.62,
+     3.7,
+     "de la foto va a cambiar"
+    ],
+    [
+     3.7,
+     4.45,
+     "y cómo."
+    ],
+    [
+     4.45,
+     5.85,
+     "Y si toca la piel,"
+    ],
+    [
+     5.85,
+     6.67,
+     "te avisa."
+    ]
+   ]
+  },
+  {
+   "kind": "face",
+   "take": "vignette-es-7.mov",
+   "in": 0.06,
+   "out": 3.6,
+   "shot": "wide",
+   "face": [
+    0.433,
+    0.37
+   ],
+   "captions": [
+    [
+     0.15,
+     2.0,
+     "La app es gratis,"
+    ],
+    [
+     2.0,
+     3.6,
+     "con todas sus funciones."
+    ]
+   ],
+   "burst": {
+    "at": 2.0,
+    "frames": 4,
+    "shots": [
+     [
+      "cull-groups/es/groups.png",
+      0.45
+     ],
+     [
+      "cull-focus/es/focus-1to1.png",
+      0.8
+     ],
+     [
+      "library-stacks/es/stack-expanded.png",
+      0.35
+     ],
+     [
+      "edit-tone/es/tone-panel.png",
+      0.82
+     ],
+     [
+      "edit-curves/es/curve-drag-poster.png",
+      0.84
+     ],
+     [
+      "edit-detail/es/detail-on.png",
+      0.83
+     ],
+     [
+      "edit-mask-brush/es/brush-paint-poster.png",
+      0.62
+     ],
+     [
+      "edit-index/es/edit-overview.png",
+      0.62
+     ],
+     [
+      "edit-transform/es/perspective.png",
+      0.78
+     ],
+     [
+      "graph-building/es/connect-wire.png",
+      0.45
+     ],
+     [
+      "export-watermark/es/watermark-editor.png",
+      0.8
+     ],
+     [
+      "export-size/es/size-fit.png",
+      0.83
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "face",
+   "take": "vignette-es-8.mov",
+   "in": 0.2,
+   "out": 5.17,
+   "shot": "medium",
+   "face": [
+    0.47,
+    0.386
+   ],
+   "title": {
+    "y": 440,
+    "icon": {
+     "at": 3.3,
+     "y": 300,
+     "size": 104
+    },
+    "parts": [
+     [
+      "vignette.photos",
+      750,
+      3.38,
+      null,
+      112
+     ]
+    ]
+   },
+   "captions": [
+    [
+     0.25,
+     2.1,
+     "Mac, Windows y Linux."
+    ],
+    [
+     2.1,
+     3.3,
+     "Puedes descargarla"
+    ],
+    [
+     3.3,
+     5.17,
+     "en vignette.photos"
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "drop": 9.97,
+  "drop_on": 1,
+  "gain_db": -11
+ },
+ "denoise": "hqdn3d=3:2.2:9:7"
+}

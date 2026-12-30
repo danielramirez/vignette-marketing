@@ -1,0 +1,479 @@
+{
+ "voice_chain": "highpass=f=80,equalizer=f=300:t=q:w=1.2:g=-2,loudnorm=I=-16:TP=-1.5:LRA=11",
+ "scenes": [
+  {
+   "kind": "face",
+   "take": "vignette-en-1.mov",
+   "in": 0.22,
+   "out": 3.75,
+   "shot": "close",
+   "face": [
+    0.419,
+    0.403
+   ],
+   "captions": [
+    [
+     0.3,
+     1.6,
+     "Editing your own photos"
+    ],
+    [
+     1.6,
+     2.75,
+     "shouldn't cost you"
+    ],
+    [
+     2.75,
+     3.75,
+     "a monthly fee.",
+     "monthly fee",
+     3.35
+    ]
+   ]
+  },
+  {
+   "kind": "face",
+   "take": "vignette-en-2.mov",
+   "in": 0.1,
+   "out": 7.3,
+   "shot": "medium",
+   "face": [
+    0.398,
+    0.396
+   ],
+   "title": {
+    "y": 372,
+    "exit": 7.18,
+    "parts": [
+     [
+      "Vignette",
+      800,
+      3.72,
+      null,
+      205
+     ],
+     [
+      "1.0",
+      300,
+      3.87,
+      null,
+      205
+     ]
+    ]
+   },
+   "captions": [
+    [
+     0.15,
+     1.55,
+     "I'm an action photographer"
+    ],
+    [
+     1.55,
+     3.05,
+     "and a software engineer."
+    ],
+    [
+     3.05,
+     4.15,
+     "I built Vignette,"
+    ],
+    [
+     4.15,
+     5.5,
+     "the RAW editor"
+    ],
+    [
+     5.5,
+     7.3,
+     "that hides nothing."
+    ]
+   ],
+   "cards": {
+    "from": 0.05,
+    "exit": 2.85,
+    "y": 430,
+    "h": 320,
+    "speed": 1250,
+    "files": [
+     "IFG1512",
+     "DSG7089",
+     "IFG1866",
+     "IFG7516",
+     "DSG4044",
+     "IFG1720",
+     "IFG2763",
+     "IFG2324",
+     "IFG3682"
+    ]
+   }
+  },
+  {
+   "kind": "card",
+   "take": "vignette-en-3.mov",
+   "in": 0.18,
+   "out": 7.05,
+   "in_from": {
+    "type": "rise",
+    "len": 0.34
+   },
+   "card": {
+    "folder": "~/Photos/2026/surf-trip/",
+    "files": [
+     "IMG_4821.ARW",
+     "IMG_4822.ARW"
+    ],
+    "note": "your edit, open format",
+    "path_at": 0.42,
+    "arw_at": 0.85,
+    "xmp1_at": 1.75,
+    "xmp2_at": 2.75,
+    "note_at": 4.3
+   },
+   "captions": [
+    [
+     0.27,
+     1.5,
+     "Your edits live"
+    ],
+    [
+     1.5,
+     3.5,
+     "beside each photo."
+    ],
+    [
+     3.5,
+     5.4,
+     "Your photos are yours,"
+    ],
+    [
+     5.4,
+     7.05,
+     "with or without Vignette."
+    ]
+   ]
+  },
+  {
+   "kind": "rec",
+   "view": "recipe",
+   "take": "vignette-en-4.mov",
+   "in": 0.05,
+   "out": 3.95,
+   "in_from": {
+    "type": "left",
+    "len": 0.34
+   },
+   "rec": "recipe-batch-master.mov",
+   "offset": 0.33,
+   "grid_at": 1.72,
+   "grid_rec": 4.6,
+   "speed": 4,
+   "cam_graph": [
+    [
+     0.05,
+     1430,
+     620,
+     600
+    ],
+    [
+     1.72,
+     1520,
+     600,
+     520
+    ]
+   ],
+   "cam_grid": [
+    [
+     1.72,
+     1650,
+     900,
+     976
+    ],
+    [
+     3.95,
+     1800,
+     900,
+     900
+    ]
+   ],
+   "captions": [
+    [
+     0.1,
+     1.1,
+     "And a recipe"
+    ],
+    [
+     1.1,
+     2.8,
+     "edits 100 photos"
+    ],
+    [
+     2.8,
+     3.95,
+     "as easy as one."
+    ]
+   ]
+  },
+  {
+   "kind": "face",
+   "take": "vignette-en-5.mov",
+   "in": 0.45,
+   "out": 2.95,
+   "shot": "close",
+   "face": [
+    0.406,
+    0.397
+   ],
+   "captions": [
+    [
+     0.5,
+     2.95,
+     "But here's what matters most to me."
+    ]
+   ]
+  },
+  {
+   "kind": "rec",
+   "view": "mixer",
+   "take": "vignette-en-6.mov",
+   "in": 0.25,
+   "out": 7.85,
+   "in_from": {
+    "type": "rise",
+    "len": 0.34
+   },
+   "rec": "aop-color-take1-master.mov",
+   "offset": 0.3,
+   "cam": [
+    [
+     0.4,
+     1400,
+     868,
+     976
+    ],
+    [
+     2.2,
+     1430,
+     880,
+     976
+    ],
+    [
+     3.3,
+     1600,
+     950,
+     760
+    ],
+    [
+     4.6,
+     1560,
+     980,
+     700
+    ],
+    [
+     5.6,
+     1560,
+     1050,
+     540
+    ],
+    [
+     6.6,
+     1700,
+     1050,
+     540
+    ],
+    [
+     7.2,
+     2360,
+     1050,
+     720
+    ],
+    [
+     8.15,
+     2400,
+     1060,
+     700
+    ]
+   ],
+   "captions": [
+    [
+     0.3,
+     2.1,
+     "Before you move a slider,"
+    ],
+    [
+     2.1,
+     3.0,
+     "it shows you"
+    ],
+    [
+     3.0,
+     4.0,
+     "which part of the photo will change,"
+    ],
+    [
+     4.0,
+     5.2,
+     "and how."
+    ],
+    [
+     5.2,
+     6.9,
+     "And if it touches skin,"
+    ],
+    [
+     6.9,
+     7.85,
+     "it warns you."
+    ]
+   ],
+   "rec_max": 7.95
+  },
+  {
+   "kind": "face",
+   "take": "vignette-en-7.mov",
+   "in": 0.3,
+   "out": 3.75,
+   "shot": "wide",
+   "face": [
+    0.433,
+    0.406
+   ],
+   "captions": [
+    [
+     0.35,
+     1.43,
+     "The app is free,"
+    ],
+    [
+     1.43,
+     3.75,
+     "with all the features."
+    ]
+   ],
+   "burst": {
+    "at": 1.45,
+    "frames": 4,
+    "shots": [
+     [
+      "cull-groups/en/groups.png",
+      0.45
+     ],
+     [
+      "cull-focus/en/focus-1to1.png",
+      0.8
+     ],
+     [
+      "library-stacks/en/stack-expanded.png",
+      0.35
+     ],
+     [
+      "library-stacks/en/auto-stack.png",
+      0.45
+     ],
+     [
+      "edit-tone/en/tone-panel.png",
+      0.82
+     ],
+     [
+      "edit-curves/en/curve-drag-poster.png",
+      0.84
+     ],
+     [
+      "edit-detail/en/detail-on.png",
+      0.83
+     ],
+     [
+      "edit-mask-brush/en/brush-paint-poster.png",
+      0.62
+     ],
+     [
+      "edit-index/en/edit-overview.png",
+      0.62
+     ],
+     [
+      "edit-transform/en/perspective.png",
+      0.78
+     ],
+     [
+      "graph-building/en/connect-wire.png",
+      0.45
+     ],
+     [
+      "graph-panels-and-nodes/en/nodes-view.png",
+      0.45
+     ],
+     [
+      "export-watermark/en/watermark-editor.png",
+      0.8
+     ],
+     [
+      "export-watermark/en/watermark-preview.png",
+      0.5
+     ],
+     [
+      "export-metadata/en/metadata.png",
+      0.83
+     ],
+     [
+      "export-size/en/size-pad.png",
+      0.6
+     ],
+     [
+      "export-size/en/size-fit.png",
+      0.83
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "face",
+   "take": "vignette-en-8.mov",
+   "in": 0.2,
+   "out": 5.2,
+   "shot": "medium",
+   "face": [
+    0.419,
+    0.405
+   ],
+   "title": {
+    "y": 405,
+    "icon": {
+     "at": 3.22,
+     "y": 303,
+     "size": 104
+    },
+    "parts": [
+     [
+      "vignette.photos",
+      750,
+      3.32,
+      null,
+      112
+     ]
+    ]
+   },
+   "captions": [
+    [
+     0.25,
+     2.1,
+     "Mac, Windows and Linux."
+    ],
+    [
+     2.1,
+     3.2,
+     "Get it now"
+    ],
+    [
+     3.2,
+     5.2,
+     "at vignette.photos"
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "drop": 9.97,
+  "drop_on": 1,
+  "gain_db": -11
+ },
+ "denoise": "hqdn3d=3:2.2:9:7"
+}

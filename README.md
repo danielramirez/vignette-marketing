@@ -6,6 +6,8 @@ Videos and posts that promote Vignette. Each piece has its own folder.
 | --- | --- |
 | `launch-2026/` | The Vignette 1.0 launch reel: vertical, about 37 s (Spanish) and 40 s (English), Daniel to camera, for Instagram, TikTok and YouTube Shorts |
 
+What comes next: `series-2027.md`, the two series (shorts and tutorials) and their rough calendar.
+
 Shared by every piece:
 - `fonts/`: Inter Tight and JetBrains Mono as TTF (converted from the site's `@fontsource-variable` packages; SIL Open Font License, texts beside them).
 - `brand/app-icon.png`: the app icon, 360 px, from the site's `src/assets/brand/app-icon.svg`.
